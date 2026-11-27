@@ -117,8 +117,8 @@ def main():
     set_he_ids(splits, manifest, b_ids)
     images = find_images_dir(project, args.images_dir, b_ids)
 
-    out = Path(tempfile.mkdtemp(prefix="preprocess_runtime_he_b_quiet.", dir=results))
-    run_splits = out / "splits_he_b.json"
+    out = Path(tempfile.mkdtemp(prefix="preprocess_runtime_he_eval.", dir=results))
+    run_splits = out / "splits_he_eval.json"
     run_splits.write_text(json.dumps(splits, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print(f"cpu{args.cpu}, B 원본 ID {', '.join(b_ids)}", flush=True)
