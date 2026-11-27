@@ -1,0 +1,170 @@
+{
+  "created_at": "2026-11-25T03:17:03+00:00",
+  "schema": [
+    "image_id",
+    "distortion",
+    "feature_type",
+    "resolution",
+    "dimension",
+    "values"
+  ],
+  "layout": "{role}/{feature_type}_{resolution}/{image_id}__{distortion}.json",
+  "config": {
+    "seed": 2026,
+    "base_size": 128,
+    "base_resize_interp": "INTER_AREA",
+    "resolutions": [
+      16,
+      32
+    ],
+    "feature_types": [
+      "pixel",
+      "edge"
+    ],
+    "feature_resize_interp": "INTER_AREA",
+    "edge": {
+      "gaussian_ksize": 3,
+      "gaussian_sigma": 0.8,
+      "sobel_ksize": 3,
+      "sobel_ddepth": "CV_64F",
+      "sobel_scale": 1,
+      "sobel_delta": 0,
+      "border": "BORDER_REFLECT_101",
+      "normalization": "sqrt(Gx^2+Gy^2) / (4*sqrt(2))"
+    },
+    "value_range": [
+      0.0,
+      1.0
+    ],
+    "flatten_order": "row-major",
+    "dtype": "float64"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5"
+  },
+  "splits_seed": 2026,
+  "query_subset": "dev_initial",
+  "reference_subset": "dev_initial",
+  "query_ids": [
+    "140075",
+    "176019",
+    "187029",
+    "27059",
+    "76002"
+  ],
+  "reference_ids": [
+    "140075",
+    "176019",
+    "187029",
+    "27059",
+    "76002"
+  ],
+  "he_ids": [
+    "181021",
+    "187058",
+    "207049",
+    "257098",
+    "335088",
+    "372019",
+    "48025",
+    "49024",
+    "69000",
+    "80085"
+  ],
+  "he_ids_in_query": [],
+  "distortions": [
+    "identity",
+    "brightness_plus",
+    "brightness_minus",
+    "noise_002",
+    "noise_005",
+    "blur_2",
+    "blur_4",
+    "shift_4",
+    "shift_8",
+    "rotation_5"
+  ],
+  "distortion_config": {
+    "order": [
+      "identity",
+      "brightness_plus",
+      "brightness_minus",
+      "noise_002",
+      "noise_005",
+      "blur_2",
+      "blur_4",
+      "shift_4",
+      "shift_8",
+      "rotation_5"
+    ],
+    "params": {
+      "identity": {},
+      "brightness_plus": {
+        "delta": 0.1,
+        "clip": [
+          0.0,
+          1.0
+        ]
+      },
+      "brightness_minus": {
+        "delta": -0.1,
+        "clip": [
+          0.0,
+          1.0
+        ]
+      },
+      "noise_002": {
+        "sigma": 0.02,
+        "clip": [
+          0.0,
+          1.0
+        ],
+        "seed": "default_rng([SEED, image_seed(image_id)])"
+      },
+      "noise_005": {
+        "sigma": 0.05,
+        "clip": [
+          0.0,
+          1.0
+        ],
+        "seed": "default_rng([SEED, image_seed(image_id)])"
+      },
+      "blur_2": {
+        "sigma": 2.0,
+        "ksize": 25,
+        "border": "BORDER_REFLECT_101"
+      },
+      "blur_4": {
+        "sigma": 4.0,
+        "ksize": 25,
+        "border": "BORDER_REFLECT_101"
+      },
+      "shift_4": {
+        "dx": 4,
+        "direction": "right",
+        "border": "BORDER_REFLECT_101"
+      },
+      "shift_8": {
+        "dx": 8,
+        "direction": "right",
+        "border": "BORDER_REFLECT_101"
+      },
+      "rotation_5": {
+        "angle_deg": 5.0,
+        "direction": "counter-clockwise",
+        "center": "((W-1)/2, (H-1)/2)",
+        "interp": "INTER_LINEAR",
+        "border": "BORDER_REFLECT_101"
+      }
+    },
+    "seed": 2026
+  },
+  "counts": {
+    "query_vectors_per_feature": 50,
+    "reference_vectors_per_feature": 5,
+    "files_written": 220
+  },
+  "preprocess_ms_median": 1.4044000000694723
+}

@@ -1,0 +1,24 @@
+{
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "machine": "AMD64",
+  "logical_cpus": 12,
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.16",
+  "opencv": "5.1.0",
+  "numpy": "2.5.5",
+  "cv2_threads": 1,
+  "images": [
+    "181021",
+    "187058",
+    "207049",
+    "257098",
+    "335088",
+    "372019",
+    "48025",
+    "49024",
+    "69000",
+    "80085"
+  ],
+  "warmup": 3,
+  "repeat": 30
+}

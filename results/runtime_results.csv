@@ -1,0 +1,9 @@
+feature,dimension,sum_mode,sum_slots,pairs,warmup_per_pair,repeats_per_pair,samples,median_ms,p95_ms
+pixel_16,256,full,4096,10,3,30,300,10.2697,14.2970
+pixel_16,256,partial,256,10,3,30,300,7.5645,10.5700
+edge_16,256,full,4096,10,3,30,300,10.0404,11.0770
+edge_16,256,partial,256,10,3,30,300,7.3885,8.1657
+pixel_32,1024,full,4096,10,3,30,300,10.0587,11.0988
+pixel_32,1024,partial,1024,10,3,30,300,8.7263,9.6248
+edge_32,1024,full,4096,10,3,30,300,10.5341,14.5307
+edge_32,1024,partial,1024,10,3,30,300,9.0385,12.5697

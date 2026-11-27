@@ -1,0 +1,13 @@
+feature,dimension,stage,pairs,warmup_per_pair,repeats_per_pair,samples,calls_per_sample,median_us,p95_us
+pixel_16,256,plaintext_mse,10,3,30,300,100,0.157,0.163
+pixel_16,256,encode_encrypt,10,3,30,300,1,1847.015,2404.181
+pixel_16,256,decrypt_decode,10,3,30,300,1,289.426,369.930
+edge_16,256,plaintext_mse,10,3,30,300,100,0.157,0.164
+edge_16,256,encode_encrypt,10,3,30,300,1,1872.475,2731.918
+edge_16,256,decrypt_decode,10,3,30,300,1,291.074,390.647
+pixel_32,1024,plaintext_mse,10,3,30,300,100,0.689,0.716
+pixel_32,1024,encode_encrypt,10,3,30,300,1,1841.121,2279.079
+pixel_32,1024,decrypt_decode,10,3,30,300,1,289.021,342.985
+edge_32,1024,plaintext_mse,10,3,30,300,100,0.690,0.717
+edge_32,1024,encode_encrypt,10,3,30,300,1,1849.070,2306.920
+edge_32,1024,decrypt_decode,10,3,30,300,1,287.672,333.810

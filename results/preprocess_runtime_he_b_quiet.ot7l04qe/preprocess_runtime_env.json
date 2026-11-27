@@ -1,0 +1,36 @@
+{
+  "cpu": "Intel(R) Xeon(R) Gold 5415+",
+  "machine": "x86_64",
+  "logical_cpus": 32,
+  "os": "Linux-5.15.0-187-generic-x86_64-with-glibc2.35",
+  "python": "3.12.16",
+  "opencv": "5.1.0",
+  "numpy": "2.5.5",
+  "cv2_threads": 1,
+  "images": [
+    "120003",
+    "130066",
+    "163096",
+    "196062",
+    "279005",
+    "289011",
+    "334025",
+    "372019",
+    "41006",
+    "45000"
+  ],
+  "warmup": 3,
+  "repeat": 30,
+  "prewarm_sec": 3.0,
+  "order": "interleaved: rep -> image -> (feature_type, resolution)",
+  "cpu_affinity": [
+    11
+  ],
+  "cpufreq_governor": "powersave",
+  "energy_performance_preference": "balance_performance",
+  "load_avg_before": [
+    0.3369140625,
+    0.396484375,
+    0.744140625
+  ]
+}
